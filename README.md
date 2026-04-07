@@ -1,6 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Chan Nyein Aung</h1>
 <h3 align="center">💻 Aspiring Software Developer | 🚀 Future AI Engineer</h3>
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Learning+C%2B%2B;Building+Projects;Future+AI+Engineer;Never+Stop+Learning" />
 </p>
@@ -50,7 +51,7 @@
 
 ### 📫 Contact  
 <p>
-  <a href="mailto:your@email.com">
+  <a href="mailto:4chann01@gmail.com">
     <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
